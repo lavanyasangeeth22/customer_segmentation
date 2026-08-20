@@ -340,8 +340,8 @@ Name: count, dtype: int64
 
 1. Clone this repository:
   ```bash
-   git clone <https://github.com/lavanyasangeeth22/customer_segmentation>
-   cd <your-repo-folder>
+   git clone https://github.com/lavanyasangeeth22/customer_segmentation
+   cd customer_segmentation
   ```
 2. Install dependencies:
   ```bash
